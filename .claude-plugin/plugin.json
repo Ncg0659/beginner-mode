@@ -1,0 +1,18 @@
+{
+  "name": "beginner-mode",
+  "displayName": "Beginner Mode",
+  "version": "1.1.0",
+  "description": "Makes AI coding agents safer for people who cannot read code yet: small steps, safety points, plain words, honest test reports.",
+  "author": {
+    "name": "Ncg0659",
+    "url": "https://github.com/Ncg0659"
+  },
+  "homepage": "https://github.com/Ncg0659/beginner-mode",
+  "repository": "https://github.com/Ncg0659/beginner-mode",
+  "license": "MIT",
+  "keywords": [
+    "beginners",
+    "vibe-coding",
+    "safety"
+  ]
+}

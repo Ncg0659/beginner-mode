@@ -1,0 +1,15 @@
+{
+  "name": "beginner-mode",
+  "owner": {
+    "name": "Ncg0659",
+    "url": "https://github.com/Ncg0659"
+  },
+  "description": "Makes AI coding agents safer for people who cannot read code yet: small steps, safety points, plain words, honest test reports.",
+  "plugins": [
+    {
+      "name": "beginner-mode",
+      "source": "./",
+      "description": "Makes AI coding agents safer for people who cannot read code yet: small steps, safety points, plain words, honest test reports."
+    }
+  ]
+}

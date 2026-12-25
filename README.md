@@ -2,9 +2,13 @@
 
 **A skill that makes AI coding agents safe for people who can't read the code yet.**
 
-Millions of people now build apps and games with Claude, Codex or Cursor without knowing how to code. The agent is fast — and nobody is checking its work. One "small refactor" later, the thing that worked yesterday is gone.
+More and more people build apps and games with Claude, Codex or Cursor without knowing how to code. The agent is fast — and nobody is checking its work. One "small refactor" later, the thing that worked yesterday is gone.
 
 `beginner-mode` turns the agent into a careful partner:
+
+![Side by side: without the skill the agent rewrites six files and says done; with it the agent makes one change and says what was checked](assets/demo.png)
+
+*Illustration of the behavior the skill asks for.*
 
 | Without | With `beginner-mode` |
 |---|---|
@@ -36,13 +40,28 @@ Millions of people now build apps and games with Claude, Codex or Cursor without
 
 ## Install
 
-**Claude Code**
+**Claude Code** (plugin, two commands in your terminal)
 ```bash
-git clone https://github.com/Ncg0659/beginner-mode.git
-cp -r beginner-mode/skills/beginner-mode ~/.claude/skills/
+claude plugin marketplace add Ncg0659/beginner-mode
+claude plugin install beginner-mode@beginner-mode
 ```
 
-**claude.ai** — zip the `skills/beginner-mode` folder and upload it as a custom skill.
+**Codex, Cursor and other agents that read `SKILL.md`**
+```bash
+npx skills add Ncg0659/beginner-mode
+```
+
+**claude.ai**: zip the `skills/beginner-mode` folder and upload it as a custom skill.
+
+<details>
+<summary>Manual install</summary>
+
+```bash
+git clone https://github.com/Ncg0659/beginner-mode.git
+mkdir -p ~/.claude/skills
+cp -r beginner-mode/skills/* ~/.claude/skills/
+```
+</details>
 
 It triggers when you say things like *"I'm a beginner"*, *"I don't know how to code"* or *"kodlama bilmiyorum"*, and answers in your language.
 
@@ -52,8 +71,13 @@ It triggers when you say things like *"I'm a beginner"*, *"I don't know how to c
 - Teachers running AI-assisted coding classes
 - Anyone who wants their agent to be a bit more careful
 
+## What it can't do
+It is a set of instructions, not a lock. It steers the agent toward careful habits but can't guarantee them, so keep backups of anything you care about.
+
 ## Contributing
 Issues and PRs welcome — especially real "the agent broke my project" stories that this skill should have prevented.
+
+If it saves you from one bad "small refactor", a ⭐ helps the next beginner find it.
 
 ## License
 MIT
